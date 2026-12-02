@@ -1,0 +1,9 @@
+poll_seconds: 30   # 30 altına inme: engellenme riski artar
+
+trips:
+  - from: "Ankara Gar"
+    to: "İstanbul(Söğütlüçeşme)"
+    date: "2026-12-20"        # YYYY-MM-DD
+    time_from: "07:00"
+    time_to: "12:00"
+    min_seats: 1
